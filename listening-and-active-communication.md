@@ -3,7 +3,7 @@
 
 ## 1. Active Listening:
 
-### Q1. What are the steps/strategies to do Active Listening?
+### Question 1. What are the steps/strategies to do Active Listening?
 
 1. Pay attention to the speaker.
 2. Maintain eye contact.
@@ -16,7 +16,7 @@
 
 ## 2. Reflective Listening:
 
-### Q2. According to Fisher's model, what are the key points of Reflective Listening?
+### Question 2. According to Fisher's model, what are the key points of Reflective Listening?
 
 1. Listen carefully without interrupting.
 2. Understand the speaker's feelings and emotions.
@@ -28,7 +28,7 @@
 
 ## 3. Reflection:
 
-### Q3. What are the obstacles in your listening process?
+### Question 3. What are the obstacles in your listening process?
 
 1. Mobile notifications and other distractions.
 2. Lack of concentration.
@@ -37,7 +37,7 @@
 5. Thinking about other tasks.
 6. Difficulty understanding some technical terms.
 
-### Q4. What can you do to improve your listening?
+### Question 4. What can you do to improve your listening?
 
 1. Avoid distractions during conversations.
 2. Focus completely on the speaker.
@@ -48,28 +48,28 @@
 
 ## 4. Types of Communication:
 
-### Q5. When do you switch to Passive communication style in your day-to-day life?
+### Question 5. When do you switch to Passive communication style in your day-to-day life?
 
 - When talking to seniors or managers.
 - When I want to avoid arguments.
 - When I hesitate to express my opinions.
 - When I accept additional work even with a busy schedule.
 
-### Q6. When do you switch into Aggressive communication styles in your day-to-day life?
+### Question 6. When do you switch into Aggressive communication styles in your day-to-day life?
 
 - When someone repeatedly interrupts me.
 - When I get frustrated or angry.
 - When someone does not respect my time.
 - When I am under work pressure.
 
-### Q7. When do you switch into Passive-Aggressive communication styles in your day-to-day life?
+### Question 7. When do you switch into Passive-Aggressive communication styles in your day-to-day life?
 
 - When I feel hurt but don't express it directly.
 - When I use sarcasm to express frustration.
 - When I avoid talking to someone because I am upset.
 - When I complain about someone instead of discussing the issue directly.
 
-### Q8. How can you make your communication assertive?
+### Question 8. How can you make your communication assertive?
 
 1. Express my thoughts clearly and confidently.
 2. Respect other people's opinions.
